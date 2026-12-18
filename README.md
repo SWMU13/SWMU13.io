@@ -25,7 +25,7 @@ Bienvenue dans mon projet !
 
 # 📌 SLIDE 2 — Projet-Finder
 
-Présentation du contexte et des objectifs.
+C'est un projet qui permet de réserver une chambre sur plusieurs hôtel 
 
 [⬅️ Précédent](#slide-1--présentation)
 
