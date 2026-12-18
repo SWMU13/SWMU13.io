@@ -25,7 +25,7 @@ Bienvenue dans mon projet !
 
 # 📌 SLIDE 2 — Projet-Finder
 
-C'est un projet qui permet de réserver une chambre sur plusieurs hôtel 
+C'est un projet qui permet de réserver une chambre sur plusieurs hôtels
 
 [⬅️ Précédent](#slide-1--présentation)
 
